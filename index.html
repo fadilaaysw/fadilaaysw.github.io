@@ -2,98 +2,418 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Fadila's Data Analytics Portfolio">
-    <title>Fadila | Data Analyst & Business Intelligence</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fadila's portfolio — Data Analyst, Mathematics Graduate, and Business Intelligence enthusiast.">
+  <meta name="theme-color" content="#203B2D">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Fadila | Data Analyst Portfolio</title>
 
-    <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
 
-    <header id="home">
-        <nav class="navbar">
-            <a href="#home" class="logo">F<span>.</span></a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#expertise">Expertise</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact" class="nav-contact">Let's Connect ↗</a>
-            </div>
-        </nav>
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="#home" class="logo">FADILA<span>.</span></a>
 
-        <main class="hero container">
-            <div class="hero-content">
-                <span class="eyebrow">DATA ANALYST · BUSINESS INTELLIGENCE</span>
-                <h1>Turning data<br>into <span>direction.</span></h1>
-                <p class="hero-description">
-                    I explore data, uncover meaningful patterns, and translate
-                    analytical insights into better business decisions.
-                </p>
-                <div class="hero-actions">
-                    <a href="#projects" class="button button-primary">Explore My Work ↗</a>
-                    <a href="#about" class="button button-outline">More About Me</a>
-                </div>
-                <div class="hero-note">
-                    <span class="status-dot"></span>
-                    Mathematics Graduate · Based in Indonesia
-                </div>
-            </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
 
-            <div class="hero-visual">
-                <div class="visual-label">ANALYTICAL THINKING / 001</div>
-                <div class="visual-orbit orbit-one"></div>
-                <div class="visual-orbit orbit-two"></div>
-                <div class="visual-core">DATA<br><span>→</span><br>INSIGHT</div>
-                <div class="visual-tag tag-one">01 / EXPLORE</div>
-                <div class="visual-tag tag-two">02 / ANALYZE</div>
-                <div class="visual-tag tag-three">03 / DECIDE</div>
-                <div class="visual-caption">Clarity through data.</div>
-            </div>
-        </main>
-    </header>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-contact">Let's Connect ↗</a>
+    </div>
+  </nav>
 
-    <section id="about" class="section container">
-        <span class="eyebrow">01 — ABOUT ME</span>
-        <h2>Curious by nature.<br><span>Analytical by approach.</span></h2>
-        <p>
-            I'm a Mathematics graduate interested in business analytics,
-            data-driven problem solving, and transforming complex information
-            into actionable insights.
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero container" id="home">
+
+      <div class="hero-content">
+        <p class="eyebrow">
+          MATHEMATICS GRADUATE · DATA ANALYST
         </p>
-    </section>
 
-    <section id="expertise" class="section container">
-        <span class="eyebrow">02 — WHAT I DO</span>
-        <h2>Areas of <span>focus.</span></h2>
-        <div class="expertise-grid">
-            <article>01 <h3>Data Analysis</h3><p>Exploring datasets and identifying meaningful patterns.</p></article>
-            <article>02 <h3>Business Intelligence</h3><p>Communicating insights through reporting and visualization.</p></article>
-            <article>03 <h3>Problem Solving</h3><p>Applying analytical thinking to business challenges.</p></article>
+        <h1>
+          Turning data<br>
+          into <span>direction.</span>
+        </h1>
+
+        <p class="hero-description">
+          I work with data to uncover patterns, communicate insights,
+          and support better decisions. Interested in the intersection
+          of analytics, business, and problem-solving.
+        </p>
+
+        <div class="hero-actions">
+          <!-- Replace # with your LinkedIn URL -->
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+          <!-- Upload your CV to assets/docs/Fadila_CV.pdf -->
+          <a href="assets/docs/Fadila_CV.pdf" class="btn btn-outline" download>
+            Download CV ↓
+          </a>
         </div>
+
+        <div class="hero-meta">
+          <span class="availability-dot"></span>
+          Based in Indonesia · Open to opportunities
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <div class="hero-image-frame">
+          <!-- Replace profile.jpg with your actual photo filename -->
+          <img
+            src="assets/images/profile.jpg"
+            alt="Professional portrait of Fadila"
+            class="profile-image"
+          >
+
+          <div class="image-caption">
+            <span>DATA</span>
+            <span>·</span>
+            <span>INSIGHTS</span>
+            <span>·</span>
+            <span>IMPACT</span>
+          </div>
+        </div>
+
+        <div class="hero-sticker">
+          <span class="sticker-number">01</span>
+          <span>Curiosity<br>drives analysis.</span>
+        </div>
+
+        <div class="hero-decoration"></div>
+      </div>
+
     </section>
 
-    <section id="projects" class="section container">
-        <span class="eyebrow">03 — SELECTED WORK</span>
-        <h2>Turning questions<br>into <span>insights.</span></h2>
-        <p>Selected analytical projects and case studies will be featured here.</p>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+
+        <div class="section-label">01 — ABOUT ME</div>
+
+        <div class="about-grid">
+          <div>
+            <h2 class="section-heading">
+              Analytical thinking.<br>
+              <span>Practical perspective.</span>
+            </h2>
+          </div>
+
+          <div class="about-copy">
+            <p>
+              I am a Mathematics graduate from Universitas Sebelas Maret
+              with an interest in data analytics and business intelligence.
+            </p>
+
+            <p>
+              My experience includes working with statistical data,
+              data processing, survey-related activities, and reporting.
+              I enjoy turning complex information into something clearer
+              and more useful for decision-making.
+            </p>
+
+            <p>
+              I am continuously developing my analytical and technical
+              skills through professional experience and independent learning.
+            </p>
+
+            <div class="education-note">
+              <span class="education-year">2026</span>
+              <div>
+                <strong>Bachelor of Mathematics</strong>
+                <span>Universitas Sebelas Maret · GPA 3.46/4.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-strip">
+          <span>Excel & Power Query</span>
+          <span>Power BI</span>
+          <span>Looker Studio</span>
+          <span>SPSS</span>
+          <span>SQL</span>
+          <span>Python</span>
+        </div>
+
+      </div>
     </section>
 
-    <section id="contact" class="section container">
-        <span class="eyebrow">04 — GET IN TOUCH</span>
-        <h2>Let's make data<br><span>mean something.</span></h2>
-        <a href="mailto:YOUR_EMAIL@example.com" class="button button-primary">Get in touch ↗</a>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+
+        <div class="section-label">02 — SELECTED WORK</div>
+
+        <div class="section-title-row">
+          <h2 class="section-heading">
+            Work that tells<br>
+            <span>a story.</span>
+          </h2>
+
+          <p class="section-intro">
+            A selection of analytical work and practical experience.
+            Each case study will highlight the context, approach,
+            and outcomes of the work.
+          </p>
+        </div>
+
+
+        <!-- PROJECT 01 -->
+        <article class="project-card">
+          <div class="project-visual project-visual-one">
+            <div class="visual-topline">
+              <span>CASE STUDY 01</span>
+              <span>PUBLIC DATA</span>
+            </div>
+
+            <div class="data-visual">
+              <div class="data-bar bar-a"></div>
+              <div class="data-bar bar-b"></div>
+              <div class="data-bar bar-c"></div>
+              <div class="data-bar bar-d"></div>
+              <div class="data-bar bar-e"></div>
+            </div>
+
+            <div class="visual-bottomline">
+              <span>DATA PROCESSING</span>
+              <span>REPORTING</span>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>INTERNSHIP</span>
+              <span>2025</span>
+            </div>
+
+            <h3>Data Processing & Reporting</h3>
+
+            <p class="project-organization">
+              BPS Kabupaten Sragen
+            </p>
+
+            <p>
+              Worked with statistical and administrative datasets,
+              including data reconciliation, processing, and reporting
+              activities across 20 sub-districts.
+            </p>
+
+            <div class="project-tags">
+              <span>Excel</span>
+              <span>Power Query</span>
+              <span>SPSS</span>
+              <span>Data Quality</span>
+            </div>
+
+            <div class="project-highlight">
+              <strong>14+</strong>
+              <span>work outputs contributed during the internship</span>
+            </div>
+
+            <!-- Add a detailed case-study link when available -->
+            <span class="project-status">Case study details to be added</span>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 02 -->
+        <article class="project-card project-card-reverse">
+          <div class="project-visual project-visual-two">
+            <div class="visual-topline">
+              <span>CASE STUDY 02</span>
+              <span>SURVEY & ANALYTICS</span>
+            </div>
+
+            <div class="survey-visual">
+              <div class="survey-line line-one"></div>
+              <div class="survey-line line-two"></div>
+              <div class="survey-line line-three"></div>
+              <div class="survey-circle">DATA<br>INSIGHT</div>
+            </div>
+
+            <div class="visual-bottomline">
+              <span>SURVEY</span>
+              <span>REPORTING</span>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>PROFESSIONAL EXPERIENCE</span>
+              <span>SOLOPOS</span>
+            </div>
+
+            <h3>Survey & Media Analytics</h3>
+
+            <p class="project-organization">
+              Solopos
+            </p>
+
+            <p>
+              Experience involving survey preparation, Google Forms
+              setup, and analytical reporting in a media and digital
+              business environment.
+            </p>
+
+            <div class="project-tags">
+              <span>Google Forms</span>
+              <span>Data Analysis</span>
+              <span>Reporting</span>
+            </div>
+
+            <span class="project-status">Selected work — details to be added</span>
+          </div>
+        </article>
+
+        <p class="projects-note">
+          More projects and detailed case studies will be added as
+          the portfolio develops.
+        </p>
+
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 Fadila. Built with curiosity and analytical thinking.</p>
-    </footer>
 
-    <script src="assets/js/main.js"></script>
+    <!-- EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+
+        <div class="section-label">03 — EXPERIENCE</div>
+
+        <h2 class="section-heading">
+          Learning through<br>
+          <span>real-world work.</span>
+        </h2>
+
+        <div class="experience-list">
+
+          <article class="experience-item">
+            <div class="experience-date">2025 — PRESENT</div>
+
+            <div class="experience-detail">
+              <h3>Data Analyst</h3>
+              <p class="experience-company">Solopos · Indonesia</p>
+              <p>
+                Involved in data-related activities, survey preparation,
+                and analytical reporting within a media and digital
+                business environment.
+              </p>
+            </div>
+
+            <span class="experience-index">01</span>
+          </article>
+
+
+          <article class="experience-item">
+            <div class="experience-date">MAY — JUN 2025</div>
+
+            <div class="experience-detail">
+              <h3>Data Analyst Intern</h3>
+              <p class="experience-company">BPS Kabupaten Sragen</p>
+              <p>
+                Supported statistical data processing, data reconciliation,
+                and reporting activities using Excel, Power Query,
+                and SPSS.
+              </p>
+            </div>
+
+            <span class="experience-index">02</span>
+          </article>
+
+
+          <article class="experience-item">
+            <div class="experience-date">AUG — DEC 2025</div>
+
+            <div class="experience-detail">
+              <h3>Teaching & Research Assistant</h3>
+              <p class="experience-company">Department of Mathematics · UNS</p>
+              <p>
+                Assisted with academic assessment administration
+                and research-related analytical activities.
+              </p>
+            </div>
+
+            <span class="experience-index">03</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+
+        <div class="section-label">04 — GET IN TOUCH</div>
+
+        <h2>
+          Let's make<br>
+          <span>data meaningful.</span>
+        </h2>
+
+        <p>
+          Have an opportunity, project, or idea to discuss?
+          Feel free to reach out.
+        </p>
+
+        <!-- Replace with your professional email -->
+        <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-light">
+          Let's Connect ↗
+        </a>
+
+        <div class="contact-links">
+          <!-- Replace # with your LinkedIn URL -->
+          <a href="#" target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+          <a href="mailto:YOUR_EMAIL@example.com">
+            Email ↗
+          </a>
+
+          <a href="assets/docs/Fadila_CV.pdf" download>
+            Resume ↓
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <a href="#home" class="footer-logo">FADILA<span>.</span></a>
+      <p>Designed & built with curiosity.</p>
+      <p>© <span id="currentYear">2026</span> Fadila</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
-
