@@ -1,17 +1,14 @@
 
-
-// Mobile navigation
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
+// Mobile navigation
 if (menuToggle && navLinks) {
   menuToggle.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("active");
-
     menuToggle.setAttribute("aria-expanded", isOpen);
   });
 
-  // Close menu after selecting a navigation link
   navLinks.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       navLinks.classList.remove("active");
