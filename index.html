@@ -4,633 +4,344 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Fadila's professional portfolio — Data Analyst, Mathematics Graduate, and Business Intelligence enthusiast.">
-  <meta name="theme-color" content="#203B2D">
-
-  <title>Fadila | Data Analyst</title>
-
+  <meta name="description" content="Portfolio of a Mathematics graduate and Data Analyst focused on turning data into actionable insights.">
+  <title>Fadila | Data Analyst Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-
-  <!-- NAVIGATION -->
-  <nav class="navbar">
-    <a href="#home" class="logo">FADILA<span>.</span></a>
-
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span>
-    </button>
-
-    <div class="nav-links" id="navLinks">
+  <header class="site-header">
+    <a class="brand" href="#home">F<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="siteNav">
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
-      <a href="#contact" class="nav-contact">Let's Connect ↗</a>
-    </div>
-  </nav>
-
+      <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+  </header>
 
   <main>
-
-    <!-- HERO -->
-    <section class="hero container" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">MATHEMATICS GRADUATE · DATA ANALYST</p>
-
-        <h1>
-          Turning data<br>
-          into <span>direction.</span>
-        </h1>
-
-        <p class="hero-description">
-          I work with data to uncover patterns, communicate insights,
-          and support better decisions. Interested in the intersection
-          of analytics, business, and problem-solving.
-        </p>
-
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> MATHEMATICS GRADUATE · DATA ANALYST</p>
+        <h1>Turning data<br>into <em>direction.</em></h1>
+        <p class="hero-intro">I work with data to understand patterns, improve processes, and support better decisions. Curious by nature, analytical by training.</p>
         <div class="hero-actions">
-          <!-- Replace # with your LinkedIn profile URL -->
-          <a href="#" class="btn btn-primary"
-             target="_blank" rel="noopener noreferrer">
-            LinkedIn ↗
-          </a>
-
-          <!-- Upload your CV to assets/docs/Fadila_CV.pdf -->
-          <a href="assets/docs/Fadila_CV.pdf"
-             class="btn btn-outline" download>
-            Download CV ↓
-          </a>
+          <a class="button button-dark" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-light" href="assets/docs/Fadila_CV.pdf" target="_blank" rel="noopener">View CV <span>↗</span></a>
+          <button class="button button-outline" type="button" data-print>Download Portfolio PDF <span>↓</span></button>
         </div>
-
         <div class="hero-meta">
-          <span class="availability-dot"></span>
-          Based in Indonesia · Open to opportunities
+          <span>Based in Indonesia</span>
+          <span class="meta-line"></span>
+          <span>Open to opportunities</span>
         </div>
       </div>
 
-      <div class="hero-image-wrap">
-        <div class="hero-image-frame">
-          <img
-            src="assets/images/profile.jpg"
-            alt="Professional portrait of Fadila"
-            class="profile-image"
-          >
-
-          <div class="image-caption">
-            <span>DATA</span><span>·</span>
-            <span>INSIGHTS</span><span>·</span>
-            <span>IMPACT</span>
-          </div>
+      <div class="hero-visual">
+        <div class="hero-photo-frame">
+          <img src="assets/images/profile.jpg" alt="Professional portrait of Fadila" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+          <span class="photo-placeholder-text">ADD YOUR<br>PROFILE PHOTO</span>
         </div>
-
-        <div class="hero-sticker">
-          <span class="sticker-number">01</span>
-          <span>Curiosity<br>drives analysis.</span>
-        </div>
-
-        <div class="hero-decoration"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="floating-note note-top"><span class="note-icon">↗</span><span>Curiosity<br><b>drives insight</b></span></div>
+        <div class="floating-note note-bottom"><span class="note-number">01</span><span>Data → Insight → Action</span></div>
+        <div class="hero-shape"></div>
       </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a>
     </section>
 
-
-    <!-- ABOUT -->
-    <section class="section about-section" id="about">
-      <div class="container">
-        <div class="section-label">01 — ABOUT ME</div>
-
-        <div class="about-grid">
-          <div>
-            <h2 class="section-heading">
-              Analytical thinking.<br>
-              <span>Practical perspective.</span>
-            </h2>
-          </div>
-
-          <div class="about-copy">
-            <p>
-              I am a Mathematics graduate from Universitas Sebelas Maret
-              with an interest in data analytics and business intelligence.
-            </p>
-
-            <p>
-              My experience includes statistical data processing,
-              survey research, data quality control, reporting,
-              and analytical work across public and private-sector contexts.
-            </p>
-
-            <p>
-              I enjoy working with data, understanding the story behind
-              the numbers, and translating findings into clear information
-              that can support decision-making.
-            </p>
-
-            <div class="education-note">
-              <span class="education-year">2026</span>
-              <div>
-                <strong>Bachelor of Mathematics</strong>
-                <span>Universitas Sebelas Maret · GPA 3.46/4.00</span>
-              </div>
-            </div>
-          </div>
+    <section class="section section-about" id="about">
+      <div class="section-wrap about-grid">
+        <div>
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>Analytical thinking.<br><em>Practical impact.</em></h2>
         </div>
-
-        <div class="skill-area">
-          <p class="skill-heading">TOOLS & TECHNOLOGIES</p>
-          <div class="skill-strip">
-            <span>Excel</span>
-            <span>Power Query</span>
-            <span>Power BI</span>
-            <span>Looker Studio</span>
-            <span>SPSS</span>
-            <span>Python</span>
-            <span>SQL</span>
-            <span>QGIS</span>
+        <div class="about-content">
+          <p class="lead">I am a Mathematics graduate from Universitas Sebelas Maret with an interest in business analytics, research, and data-driven problem solving.</p>
+          <p>My experience spans data quality control, survey research, reporting, and statistical analysis. I enjoy translating raw information into clear findings that help teams understand what is happening and decide what to do next.</p>
+          <div class="about-facts">
+            <div><b>2026</b><span>B.Sc. Mathematics</span></div>
+            <div><b>UNS</b><span>Universitas Sebelas Maret</span></div>
+            <div><b>3.46/4.00</b><span>GPA</span></div>
           </div>
         </div>
       </div>
     </section>
 
-
-    <!-- PROJECTS -->
-    <section class="section projects-section" id="projects">
-      <div class="container">
-        <div class="section-label">02 — SELECTED WORK</div>
-
-        <div class="section-title-row">
-          <h2 class="section-heading">
-            Work that tells<br>
-            <span>a story.</span>
-          </h2>
-
-          <p class="section-intro">
-            Selected analytical projects, from survey research
-            and data quality control to statistical analysis
-            and research reporting.
-          </p>
+    <section class="section section-skills">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / TOOLKIT</p><h2>Tools & capabilities</h2></div>
+          <p class="heading-note">A growing toolkit built through academic work, internships, and professional projects.</p>
         </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <span class="skill-index">01</span>
+            <h3>Data & Analysis</h3>
+            <p>Data cleaning · Quality control · Exploratory analysis · Statistical analysis</p>
+            <div class="tags"><span>Excel</span><span>SPSS</span><span>Python*</span><span>SQL*</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">02</span>
+            <h3>Reporting & BI</h3>
+            <p>Data visualization · Dashboard development · Business reporting</p>
+            <div class="tags"><span>Looker Studio</span><span>Power BI*</span><span>Power Query</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">03</span>
+            <h3>Research & Business</h3>
+            <p>Survey preparation · Data validation · Research support · Financial administration</p>
+            <div class="tags"><span>Survey Research</span><span>Research</span><span>QGIS</span></div>
+          </article>
+        </div>
+        <p class="footnote">*Currently developing practical proficiency. Tools are listed to reflect learning and exposure, not advanced expertise.</p>
+      </div>
+    </section>
 
-
-        <!-- PROJECT 01: SURVEY RESEARCH -->
-        <article class="project-card">
-          <div class="project-media media-green">
-            <span class="media-kicker">CASE STUDY 01</span>
-            <div class="media-graphic">
-              <div class="graphic-number">04</div>
-              <div class="graphic-caption">SURVEY RESEARCH PROJECTS</div>
-              <div class="graphic-bars">
-                <i></i><i></i><i></i><i></i><i></i>
-              </div>
+    <section class="section section-experience" id="experience">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / EXPERIENCE</p><h2>Where I've contributed</h2></div>
+          <p class="heading-note">Selected professional and academic experiences.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">OCT 2026 — PRESENT</div>
+            <div class="timeline-body">
+              <div class="timeline-title"><h3>Data Analyst</h3><span>Solopos Media Group</span></div>
+              <p>Contribute to survey research and media monitoring activities, including survey preparation, data processing, quality checks, analysis, dashboard/report preparation, and insight communication.</p>
+              <div class="tags"><span>Survey Research</span><span>Data QC</span><span>Reporting</span><span>Media Monitoring</span></div>
             </div>
-            <span class="media-footer">SURVEY · ANALYSIS · REPORTING</span>
-          </div>
-
-          <div class="project-content">
-            <div class="project-meta">
-              <span>RESEARCH & ANALYTICS</span>
-              <span>SOLOPOS</span>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">MAY — JUN 2025</div>
+            <div class="timeline-body">
+              <div class="timeline-title"><h3>Data Analyst Intern</h3><span>BPS Kabupaten Sragen</span></div>
+              <p>Supported data processing and validation for statistical activities, including the 2024 Agricultural Census, business directory work, and other regional statistical outputs. Contributed to 14+ data outputs and a drinking-water access visualization covering 20 sub-districts and 208 villages.</p>
+              <div class="tags"><span>Excel</span><span>Power Query</span><span>SPSS</span><span>QGIS</span></div>
             </div>
-
-            <h3>Survey Research & Satisfaction Analysis</h3>
-            <p class="project-organization">
-              Customer and Employee Satisfaction
-            </p>
-
-            <p>
-              Contributed to four survey research projects involving
-              customer and employee satisfaction across healthcare,
-              automotive, and energy sectors. Activities covered survey
-              preparation, data processing, cleaning, validation,
-              quality control, statistical testing, dashboard development,
-              and research reporting.
-            </p>
-
-            <div class="project-tags">
-              <span>Python</span>
-              <span>SQL</span>
-              <span>SPSS</span>
-              <span>Looker Studio</span>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">AUG — DEC 2025</div>
+            <div class="timeline-body">
+              <div class="timeline-title"><h3>Teaching & Research Assistant</h3><span>Mathematics Department, UNS</span></div>
+              <p>Assisted academic activities, supported assessment data management for approximately 60 students, and contributed to research-related analytical work.</p>
+              <div class="tags"><span>Data Management</span><span>Research Support</span></div>
             </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            <p class="project-outcome">
-              <strong>Deliverables</strong>
-              <span>Statistical analysis, dashboards, and research reports.</span>
-            </p>
-          </div>
-        </article>
-
-
-        <!-- PROJECT 02: MEDIA MONITORING -->
-        <article class="project-card project-card-reverse">
-          <div class="project-media media-blue">
-            <span class="media-kicker">CASE STUDY 02</span>
-            <div class="media-graphic">
-              <div class="graphic-symbol">↗</div>
-              <div class="graphic-caption">FINANCIAL INDUSTRY INTELLIGENCE</div>
-              <div class="monitoring-lines">
-                <i></i><i></i><i></i>
-              </div>
+    <section class="section section-projects" id="projects">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects & case studies</h2></div>
+          <p class="heading-note">A closer look at how I approach data, from preparation to communication.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-survey">
+              <span class="visual-label">SURVEY RESEARCH</span>
+              <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="visual-caption">From responses<br>to useful findings</div>
             </div>
-            <span class="media-footer">MEDIA · BANKING · INSURANCE</span>
-          </div>
-
-          <div class="project-content">
-            <div class="project-meta">
-              <span>MEDIA INTELLIGENCE</span>
-              <span>SOLOPOS</span>
+            <div class="project-info">
+              <p class="project-type">01 / PROFESSIONAL PROJECT</p>
+              <h3>Survey Research & Satisfaction Analysis</h3>
+              <p>Supported multiple survey projects across sectors, including healthcare, automotive, energy, and customer or employee satisfaction. Work involved survey preparation, data processing, cleaning, validation, quality control, analysis, and reporting.</p>
+              <div class="tags"><span>Survey Data</span><span>Data Cleaning</span><span>Statistical Analysis</span><span>Reporting</span></div>
+              <a class="text-link" href="#contact">Discuss this project ↗</a>
             </div>
+          </article>
 
-            <h3>Media Monitoring & Industry Intelligence</h3>
-            <p class="project-organization">
-              Banking and Insurance Industry
-            </p>
-
-            <p>
-              Monitored daily news coverage and industry developments
-              in banking and insurance for a bank deposit guarantee
-              institution. Organized media information and supported
-              the preparation of daily, weekly, and monthly reports.
-            </p>
-
-            <div class="project-tags">
-              <span>Google Sheets</span>
-              <span>Looker Studio</span>
-              <span>Microsoft Word</span>
+          <article class="project-card">
+            <div class="project-visual visual-media">
+              <span class="visual-label">MEDIA INTELLIGENCE</span>
+              <div class="media-lines"><i></i><i></i><i></i><i></i></div>
+              <div class="media-stamp">DAILY<br>WEEKLY<br>MONTHLY</div>
             </div>
+            <div class="project-info">
+              <p class="project-type">02 / PROFESSIONAL PROJECT</p>
+              <h3>Media Monitoring & Industry Intelligence</h3>
+              <p>Prepared monitoring outputs for banking and insurance topics, organizing media coverage into structured information for periodic reporting and stakeholder review.</p>
+              <div class="tags"><span>Media Monitoring</span><span>Classification</span><span>Reporting</span></div>
+              <a class="text-link" href="#contact">Discuss this project ↗</a>
+            </div>
+          </article>
 
-            <p class="project-outcome">
-              <strong>Deliverables</strong>
-              <span>Industry monitoring and periodic reports.</span>
-            </p>
-          </div>
-        </article>
-
-
-        <!-- PROJECT 03: RSJD -->
-        <article class="project-card">
-          <div class="project-media media-yellow">
-            <span class="media-kicker">CASE STUDY 03</span>
-            <div class="media-graphic">
-              <div class="graphic-symbol">QC</div>
-              <div class="graphic-caption">PATIENT SATISFACTION DATA</div>
-              <div class="qc-checks">
+          <article class="project-card">
+            <div class="project-visual visual-qc">
+              <span class="visual-label">DATA QUALITY CONTROL</span>
+              <div class="qc-sheet">
+                <b>DATA QC</b>
+                <span>✓ Duplicate checks</span>
                 <span>✓ Data validation</span>
-                <span>✓ Reliability testing</span>
-                <span>✓ Statistical analysis</span>
+                <span>✓ Reliability checks</span>
+                <span>✓ Summary outputs</span>
               </div>
             </div>
-            <span class="media-footer">DATA QUALITY · STATISTICS · REPORT</span>
+            <div class="project-info">
+              <p class="project-type">03 / ANALYTICS PROJECT</p>
+              <h3>Patient Satisfaction Data QC</h3>
+              <p>Worked on a patient satisfaction questionnaire workflow, including respondent checks, data validation, and preparation for validity, reliability, and reporting analysis.</p>
+              <div class="tags"><span>Excel</span><span>SPSS</span><span>Python*</span><span>Looker Studio*</span></div>
+              <a class="text-link" href="#contact">Discuss this project ↗</a>
+            </div>
+          </article>
+        </div>
+        <p class="footnote">Project descriptions are summarized for portfolio purposes. Confidential respondent-level data and internal client materials are not published.</p>
+      </div>
+    </section>
+
+    <section class="section section-leadership" id="leadership">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">05 / LEADERSHIP & ACTIVITIES</p><h2>Beyond the spreadsheet</h2></div>
+          <p class="heading-note">A few moments from the teams and communities I've been part of.</p>
+        </div>
+        <div class="org-grid">
+          <article class="org-card">
+            <div class="org-head"><div><p class="project-type">2024 · STUDENT ORGANIZATION</p><h3>BEM FMIPA UNS</h3><p>Vice Minister of Finance</p></div><span class="org-count">01</span></div>
+            <p>Coordinated a finance team of five, supported 20+ programs, and helped maintain timely financial administration and reporting.</p>
+            <div class="gallery" aria-label="BEM FMIPA UNS photo gallery">
+              <img src="assets/images/bem-1.jpg" alt="BEM activity photo 1">
+              <img src="assets/images/bem-2.jpg" alt="BEM activity photo 2">
+              <img src="assets/images/bem-3.jpg" alt="BEM activity photo 3">
+            </div>
+            <span class="gallery-hint">Replace with 2–4 photos</span>
+          </article>
+
+          <article class="org-card">
+            <div class="org-head"><div><p class="project-type">2025 · STUDENT BUSINESS</p><h3>PelepahKoe</h3><p>CFO · WIBAWA UNS</p></div><span class="org-count">02</span></div>
+            <p>Managed budgeting and financial reports, conducted supplier price surveys, and supported a seven-member business team.</p>
+            <div class="gallery">
+              <img src="assets/images/pelepahkoe-1.jpg" alt="PelepahKoe activity photo 1">
+              <img src="assets/images/pelepahkoe-2.jpg" alt="PelepahKoe activity photo 2">
+              <img src="assets/images/pelepahkoe-3.jpg" alt="PelepahKoe activity photo 3">
+            </div>
+            <span class="gallery-hint">Replace with 2–4 photos</span>
+          </article>
+
+          <article class="org-card">
+            <div class="org-head"><div><p class="project-type">2023 — 2024 · STUDENT ORGANIZATION</p><h3>DEMA FMIPA UNS</h3><p>Administration & Finance Staff</p></div><span class="org-count">03</span></div>
+            <p>Supported administrative and financial documentation for organizational activities and programs.</p>
+            <div class="gallery">
+              <img src="assets/images/dema-1.jpg" alt="DEMA activity photo 1">
+              <img src="assets/images/dema-2.jpg" alt="DEMA activity photo 2">
+              <img src="assets/images/dema-3.jpg" alt="DEMA activity photo 3">
+            </div>
+            <span class="gallery-hint">Replace with 2–4 photos</span>
+          </article>
+
+          <article class="org-card">
+            <div class="org-head"><div><p class="project-type">2025 · COMMUNITY SERVICE</p><h3>KKN 108 UNS</h3><p>Treasurer</p></div><span class="org-count">04</span></div>
+            <p>Managed program finances during a 45-day community service period, supporting 11 work programs and collaboration with local small businesses.</p>
+            <div class="gallery">
+              <img src="assets/images/kkn-1.jpg" alt="KKN activity photo 1">
+              <img src="assets/images/kkn-2.jpg" alt="KKN activity photo 2">
+              <img src="assets/images/kkn-3.jpg" alt="KKN activity photo 3">
+            </div>
+            <span class="gallery-hint">Replace with 2–4 photos</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-research" id="research">
+      <div class="section-wrap research-grid">
+        <div>
+          <p class="eyebrow">06 / RESEARCH & PUBLICATIONS</p>
+          <h2>Research with<br><em>mathematical roots.</em></h2>
+          <p class="research-intro">An academic research experience that reflects my foundation in mathematical reasoning, structured problem solving, and analytical writing.</p>
+        </div>
+        <article class="publication-card">
+          <div class="publication-cover">
+            <img src="assets/images/publication-cover.jpg" alt="First page or cover of journal publication" onerror="this.style.display='none';this.parentElement.classList.add('cover-placeholder')">
+            <span class="cover-placeholder-text">ADD JOURNAL<br>FIRST PAGE / COVER</span>
           </div>
-
-          <div class="project-content">
-            <div class="project-meta">
-              <span>COMPLETED PROJECT</span>
-              <span>HEALTHCARE</span>
-            </div>
-
-            <h3>Patient Satisfaction Data Quality Control</h3>
-            <p class="project-organization">
-              Rumah Sakit Jiwa Daerah (RSJD)
-            </p>
-
-            <p>
-              Completed a quality control and statistical analysis
-              project using patient satisfaction questionnaire data.
-              The work included duplicate checking, respondent and
-              service-unit validation, data preparation, validity and
-              reliability testing, and analysis reporting.
-            </p>
-
-            <div class="project-tags">
-              <span>Excel</span>
-              <span>SPSS</span>
-              <span>Python</span>
-              <span>Looker Studio</span>
-            </div>
-
-            <p class="project-outcome">
-              <strong>Deliverable</strong>
-              <span>Completed analysis and final report.</span>
-            </p>
-          </div>
-        </article>
-
-
-        <!-- PROJECT 04: ACADEMIC RESEARCH -->
-        <article class="project-card project-card-reverse">
-          <div class="project-media media-blue">
-            <span class="media-kicker">CASE STUDY 04</span>
-            <div class="media-graphic">
-              <div class="graphic-symbol">G</div>
-              <div class="graphic-caption">GRAPH THEORY & COMBINATORICS</div>
-              <div class="graph-nodes">
-                <i></i><i></i><i></i><i></i><i></i>
-              </div>
-            </div>
-            <span class="media-footer">MATHEMATICAL RESEARCH</span>
-          </div>
-
-          <div class="project-content">
-            <div class="project-meta">
-              <span>ACADEMIC RESEARCH</span>
-              <span>2026</span>
-            </div>
-
+          <div class="publication-info">
+            <p class="project-type">JOURNAL ARTICLE · 2026</p>
             <h3>Metric Dimension of Graphs</h3>
-            <p class="project-organization">
-              Combinatorics & Graph Theory
-            </p>
-
-            <p>
-              Conducted mathematical research on the metric dimension
-              of graph structures, involving mathematical reasoning,
-              proof development, and academic writing. The research
-              was published in the Journal of Mathematics and Its
-              Applications (JMUA), Volume 15, Issue 4, 2026.
-            </p>
-
-            <div class="project-tags">
-              <span>Graph Theory</span>
-              <span>Combinatorics</span>
-              <span>LaTeX</span>
-              <span>Mathematical Proof</span>
-            </div>
-
-            <p class="project-outcome">
-              <strong>Publication</strong>
+            <p>Published in <i>Jurnal Matematika UNAND</i>, Volume 15, Issue 4, pages 594–600 (2026).</p>
+            <div class="publication-meta">
+              <span>Accreditation: Sinta 2</span>
               <span>DOI: 10.25077/jmua.15.4.594-600.2026</span>
-            </p>
-
-            <a class="text-link"
-               href="https://doi.org/10.25077/jmua.15.4.594-600.2026"
-               target="_blank" rel="noopener noreferrer">
-              View publication ↗
-            </a>
+            </div>
+            <a class="button button-dark" href="https://doi.org/10.25077/jmua.15.4.594-600.2026" target="_blank" rel="noopener">Read publication ↗</a>
           </div>
         </article>
-
-        <p class="projects-note">
-          Project visuals and selected work samples will be added.
-          Confidential information is not included.
-        </p>
       </div>
     </section>
 
-
-    <!-- EXPERIENCE -->
-    <section class="section experience-section" id="experience">
-      <div class="container">
-        <div class="section-label">03 — EXPERIENCE</div>
-
-        <h2 class="section-heading">
-          Experience beyond<br>
-          <span>the numbers.</span>
-        </h2>
-
-        <div class="experience-list">
-
-          <article class="experience-item">
-            <div class="experience-date">OCT 2026 — PRESENT</div>
-            <div class="experience-detail">
-              <h3>Data Analyst</h3>
-              <p class="experience-company">Solopos Media Group</p>
-              <p>
-                Supporting four survey research projects and one media
-                monitoring project. Survey activities include instrument
-                preparation, data processing, cleaning, validation,
-                quality control, statistical analysis, dashboard development,
-                and research reporting for clients in healthcare,
-                automotive, and energy sectors. Also monitoring banking
-                and insurance industry news and supporting daily,
-                weekly, and monthly reporting.
-              </p>
+    <section class="section section-education" id="education">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">07 / EDUCATION & CREDENTIALS</p><h2>Learning is ongoing.</h2></div>
+          <p class="heading-note">Academic background and selected learning credentials.</p>
+        </div>
+        <div class="education-grid">
+          <article class="education-main">
+            <div class="education-top"><span class="education-year">2022 — 2026</span><span class="education-mark">UNS</span></div>
+            <h3>Bachelor of Mathematics</h3>
+            <p>Universitas Sebelas Maret · Surakarta, Indonesia</p>
+            <div class="education-stats">
+              <div><b>3.46 / 4.00</b><span>GPA</span></div>
+              <div><b>2026</b><span>Graduation</span></div>
             </div>
-            <span class="experience-index">01</span>
+            <a class="text-link" href="assets/docs/ijazah.pdf" target="_blank" rel="noopener">View degree certificate ↗</a>
+            <p class="document-note">Upload a redacted copy if you choose to make this public.</p>
           </article>
 
-          <article class="experience-item">
-            <div class="experience-date">MAY — JUN 2025</div>
-            <div class="experience-detail">
-              <h3>Data Analyst Intern</h3>
-              <p class="experience-company">BPS Kabupaten Sragen</p>
-              <p>
-                Supported statistical data processing for the 2024
-                Agricultural Census, Statistical Business Register,
-                and SHPed. Conducted data cleaning, validation, and
-                reconciliation across 20 sub-districts, contributing
-                to more than 14 data processing outputs and reports.
-                Also analyzed drinking-water access data covering
-                20 sub-districts and 208 villages for 2021–2024
-                and presented the findings using QGIS.
-              </p>
+          <div class="credentials">
+            <h3>Training & certificates</h3>
+            <div class="credential-list">
+              <article class="credential"><div><b>SAP BTP & Record to Report</b><span>Professional training · 2026</span></div><a href="assets/docs/sap-certificate.pdf" target="_blank" rel="noopener">↗</a></article>
+              <article class="credential"><div><b>Intermediate Python</b><span>DataCamp · 2026</span></div><a href="assets/docs/datacamp-python.pdf" target="_blank" rel="noopener">↗</a></article>
+              <article class="credential"><div><b>SQL</b><span>DataCamp · 2026</span></div><a href="assets/docs/datacamp-sql.pdf" target="_blank" rel="noopener">↗</a></article>
+              <article class="credential"><div><b>Market Risk</b><span>Coursera · 2025</span></div><a href="assets/docs/coursera-market-risk.pdf" target="_blank" rel="noopener">↗</a></article>
+              <article class="credential"><div><b>Demand Analytics</b><span>Coursera · 2025</span></div><a href="assets/docs/coursera-demand-analytics.pdf" target="_blank" rel="noopener">↗</a></article>
             </div>
-            <span class="experience-index">02</span>
-          </article>
-
-          <article class="experience-item">
-            <div class="experience-date">AUG — DEC 2025</div>
-            <div class="experience-detail">
-              <h3>Teaching & Research Assistant</h3>
-              <p class="experience-company">
-                Department of Mathematics · Universitas Sebelas Maret
-              </p>
-              <p>
-                Assisted lecturers in Graph Theory and Discrete Mathematics,
-                supported learning materials and assessments, managed
-                assessment data for approximately 60 students, and
-                assisted in reviewing more than 100 examination papers.
-                Also supported academic research in combinatorics
-                and graph theory.
-              </p>
-            </div>
-            <span class="experience-index">03</span>
-          </article>
-
+            <p class="document-note">Add the matching PDF files in <code>assets/docs/</code>. Remove any credential you cannot verify or do not want to publish.</p>
+          </div>
         </div>
       </div>
     </section>
 
-
-    <!-- LEADERSHIP -->
-    <section class="section leadership-section">
-      <div class="container">
-        <div class="section-label">04 — LEADERSHIP & ACTIVITIES</div>
-
-        <h2 class="section-heading">
-          Beyond professional<br>
-          <span>experience.</span>
-        </h2>
-
-        <div class="leadership-grid">
-
-          <article class="leadership-card">
-            <span class="leadership-year">2024</span>
-            <h3>Vice Minister of Finance</h3>
-            <p class="leadership-org">BEM FMIPA UNS</p>
-            <p>
-              Coordinated five finance staff and managed financial
-              planning and monitoring for more than 20 organizational
-              programs. Oversaw 100+ payment transactions and supported
-              100% KPI achievement.
-            </p>
-          </article>
-
-          <article class="leadership-card">
-            <span class="leadership-year">2025</span>
-            <h3>Chief Financial Officer</h3>
-            <p class="leadership-org">PelepahKoe — WIBAWA UNS</p>
-            <p>
-              Managed budgeting, financial records, supplier price
-              surveys, and financial reporting for a student business
-              project, collaborating with a seven-member team.
-            </p>
-          </article>
-
-          <article class="leadership-card">
-            <span class="leadership-year">2023 — 2024</span>
-            <h3>Staff Administration & Finance</h3>
-            <p class="leadership-org">DEMA UNS</p>
-            <p>
-              Supported organizational administration, financial
-              documentation, record keeping, and operational activities.
-            </p>
-          </article>
-
-          <article class="leadership-card">
-            <span class="leadership-year">2025</span>
-            <h3>Treasurer</h3>
-            <p class="leadership-org">KKN 108 UNS</p>
-            <p>
-              Managed financial administration and budget monitoring
-              for 11 community programs during a 45-day community
-              service period, including collaboration with local SMEs.
-            </p>
-          </article>
-
+    <section class="section section-contact" id="contact">
+      <div class="section-wrap contact-grid">
+        <div>
+          <p class="eyebrow">08 / LET'S CONNECT</p>
+          <h2>Have a question<br>or an opportunity?</h2>
+          <p class="contact-intro">I'm open to conversations about data analytics, research, and opportunities to learn and contribute.</p>
+          <a class="contact-email" href="mailto:fadilaaysw@gmail.com">Email ↗</a>
+        </div>
+        <div class="contact-panel">
+          <p>Find me online</p>
+          <a href="https://www.linkedin.com/in/fadilaaysw/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/fadilaaysw" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+          <button class="button button-light print-bottom" data-print type="button">Print / Save as PDF ↓</button>
+          <p class="contact-small">For a PDF copy, choose “Save as PDF” in your browser's print destination.</p>
         </div>
       </div>
     </section>
-
-
-    <!-- CONTACT -->
-    <section class="contact-section" id="contact">
-      <div class="container contact-container">
-
-        <div class="contact-intro">
-          <div class="section-label">05 — GET IN TOUCH</div>
-
-          <h2>
-            Let's start<br>
-            <span>a conversation.</span>
-          </h2>
-
-          <p>
-            Have an opportunity, collaboration, or just want to say hello?
-            I'd love to hear from you.
-          </p>
-
-          <div class="contact-direct">
-            <span>Prefer email?</span>
-            <a href="mailto:fadilaaysw@gmail.com">
-              Email ↗
-            </a>
-          </div>
-
-          <div class="contact-social">
-            <a href="www.linkedin.com/in/fadilaaysw" target="_blank" rel="noopener noreferrer">
-              LinkedIn ↗
-            </a>
-            <a href="assets/docs/Fadila_CV.pdf" download>
-              Download CV ↓
-            </a>
-          </div>
-        </div>
-
-
-        <!-- FormSubmit email form -->
-        <form
-          class="contact-form"
-          action="https://formsubmit.co/fadilaaysw@gmail.com"
-          method="POST"
-        >
-          <input type="hidden" name="_subject"
-                 value="New message from Fadila's portfolio">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
-
-          <div class="form-group">
-            <label for="sender-name">Your name</label>
-            <input
-              type="text"
-              id="sender-name"
-              name="name"
-              placeholder="John Doe"
-              required
-            >
-          </div>
-
-          <div class="form-group">
-            <label for="sender-email">Your email</label>
-            <input
-              type="email"
-              id="sender-email"
-              name="email"
-              placeholder="john@email.com"
-              required
-            >
-          </div>
-
-          <div class="form-group">
-            <label for="message-subject">Subject</label>
-            <input
-              type="text"
-              id="message-subject"
-              name="message_subject"
-              placeholder="Job opportunity / Collaboration"
-              required
-            >
-          </div>
-
-          <div class="form-group">
-            <label for="sender-message">Your message</label>
-            <textarea
-              id="sender-message"
-              name="message"
-              rows="5"
-              placeholder="Hi Fadila, I'd like to discuss..."
-              required
-            ></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-light">
-            Send Message ↗
-          </button>
-
-          <p class="form-note">
-            Your message will be sent directly to my email.
-          </p>
-        </form>
-
-      </div>
-    </section>
-
   </main>
 
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container footer-inner">
-      <a href="#home" class="footer-logo">FADILA<span>.</span></a>
-      <p>Designed & built with curiosity.</p>
-      <p>© <span id="currentYear">2026</span> Fadila</p>
+  <footer class="footer">
+    <div class="section-wrap">
+      <span>© <span id="year"></span> Fadila</span>
+      <span>Built with curiosity & a little bit of data.</span>
+      <a href="#home">Back to top ↑</a>
     </div>
   </footer>
-
   <script src="assets/js/main.js"></script>
 </body>
 </html>
