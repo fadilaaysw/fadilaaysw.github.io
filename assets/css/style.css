@@ -380,10 +380,12 @@ h1 em, h2 em {
 }
 
 .timeline-title {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  align-items: baseline;
+  display: block;
+}
+
+.timeline-title h3 {
+  font-size: 21px;
+  margin-bottom: 4px;
 }
 
 .timeline-title h3 {
